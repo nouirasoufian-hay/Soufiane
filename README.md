@@ -1,13 +1,9 @@
-# NovaFlow AI — prototype de départ
+# NovaFlow AI — MVP de démonstration
 
-Projet de démarrage pour un SaaS destiné aux plombiers indépendants en France.
+Application Next.js pour plombiers indépendants : tableau de bord, clients, demandes, interventions, devis, factures, assistant simulé et offres.
 
 ## Démarrer
-1. Installer Node.js 20 ou plus récent.
-2. Exécuter `npm install`.
-3. Copier `.env.example` vers `.env.local` et renseigner les identifiants Supabase.
-4. Exécuter `npm run dev`.
+Node.js 20+, puis `npm install` et `npm run dev`.
 
-## État
-Ceci est une base de prototype, pas un SaaS prêt à commercialiser.
-L'authentification, les opérations complètes, les paiements, l'IA et les contrôles de sécurité doivent encore être développés et testés.
+## Limites importantes
+Ceci est un MVP de démonstration. Les données sont conservées dans le navigateur (localStorage), sur l'appareil utilisé uniquement. Il n'y a pas encore de compte utilisateur, serveur, base de données, synchronisation, sauvegarde, paiement, génération de PDF, envoi d'e-mails ni IA connectée. Ne pas saisir de vraies données clients. Avant commercialisation, il faut notamment ajouter et auditer l'authentification, la sécurité multi-entreprises, le RGPD, les mentions légales/CGV et les paiements. Tarifs indicatifs.
